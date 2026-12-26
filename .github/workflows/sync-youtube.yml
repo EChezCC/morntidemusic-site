@@ -1,0 +1,40 @@
+# Daily: add newly public sessions to data/catalog.json, rebuild, deploy, commit.
+# GitHub only runs schedules from the default branch, so this stays idle until the branch is merged.
+name: Sync YouTube sessions
+on:
+  schedule: [{cron: "15 15 * * *"}]   # 10:15 AM EST
+  workflow_dispatch: {}
+permissions: {contents: write}
+concurrency: {group: sync-youtube, cancel-in-progress: false}
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Find new public sessions
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python3 scripts/sync_youtube.py
+      - name: Stop if nothing is new
+        id: diff
+        run: git diff --quiet data && echo "changed=false" >> "$GITHUB_OUTPUT" || echo "changed=true" >> "$GITHUB_OUTPUT"
+      - name: Build and check
+        if: steps.diff.outputs.changed == 'true'
+        run: python3 scripts/build.py && python3 scripts/check.py
+      - name: Deploy to Cloudflare Pages
+        if: steps.diff.outputs.changed == 'true'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx --yes wrangler@4 pages deploy dist --project-name morntidemusic-site --branch main --commit-hash "$GITHUB_SHA"
+      - name: Commit the catalog
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          git config user.name "morntide-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git commit -m "sync: new YouTube sessions" data/catalog.json
+          git push
