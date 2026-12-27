@@ -102,14 +102,15 @@ def link(href, text, path, extra=""):
 
 def header(path):
     in_guides = " current" if path.strip("/") in dict(GUIDES) else ""
+    current = ' aria-current="page"' if path == "/" else ""
     guides = "".join(f"<li>{link(f'/{k}/', e(v), path)}</li>" for k, v in GUIDES)
     live = link("/live/", 'Live<span class="live-dot" aria-hidden="true" hidden></span>', path)
     return (f'<a class="skip-link" href="#main-content">Skip to content</a><header class="site-header"><div class="wrap bar">'
-            f'<a class="brand" href="/"><img src="/assets/logo-84.webp" alt="" width="42" height="42" loading="eager">MORNTIDE</a>'
+            f'<a class="brand" href="/"{current}><img src="/assets/logo-84.webp" alt="" width="42" height="42" loading="eager">MORNTIDE</a>'
             f'<nav aria-label="Main"><ul><li>{live}</li><li>{link("/pomodoro/", "Pomodoro", path)}</li><li>{link("/releases/", "Sessions", path)}</li>'
             f'<li class="has-menu"><button type="button" class="menu-button{in_guides}" popovertarget="guides" aria-expanded="false">Guides <span aria-hidden="true">▾</span></button>'
             f'<ul id="guides" popover="auto">{guides}</ul></li><li>{link("/player/", "Player", path)}</li></ul></nav>'
-            f'<a class="btn subscribe" href="{SUBSCRIBE}" data-ga="yt_subscribe_click" data-loc="nav">Subscribe on YouTube</a></div></header>')
+            f'<a class="btn subscribe" href="{SUBSCRIBE}" data-ga="yt_subscribe_click" data-loc="nav" aria-label="Subscribe on YouTube"><span class="sub-long">Subscribe on YouTube</span><span class="sub-short" aria-hidden="true">Subscribe</span></a></div></header>')
 
 
 def footer():
@@ -264,7 +265,7 @@ def pomodoro():
 <section class="wrap prose">{prose(pages.POMODORO_SECTIONS)}{faqs}</section>'''
     app = {"@context": "https://schema.org", "@type": "WebApplication", "name": "Morntide 50/10 Pomodoro Focus Timer", "url": SITE + path,
            "applicationCategory": "ProductivityApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}
-    page(path, "Free 50/10 Pomodoro Timer with Focus Music (No Ads) | Morntide",
+    page(path, "Free 50/10 Pomodoro Timer with Focus Music | Morntide",
          "Distraction-free 50/10 Deep Work, 25/5 Pomodoro, and 90/20 Ultradian focus timer paired with Morntide's 2-hour vocal-free YouTube sessions and 432/648 Hz chimes.",
          body, [app, faq_ld, crumb_ld], group="pomodoro", scripts=("pomodoro.js",))
 
