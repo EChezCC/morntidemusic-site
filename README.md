@@ -1,23 +1,25 @@
 # morntidemusic.com
 
-Static site for Morntide Music: home one-pager + one page per YouTube release (djchezerecta.com pattern).
+Static site for Morntide, generated from `data/catalog.json` and deployed to Cloudflare Pages (`morntidemusic-site`).
 
-## Data
-- `tools/update.py` → `data/catalog.json` (every public, non-live, non-Short long-form upload: description, chapters, mood, verified store links),
-  `data/shorts.json` (Shorts + parent video from their description link), `data/playlists.json`.
-  Fail-closed: a video is excluded unless yt-dlp confirms `availability=public` and not live/upcoming; zero videos aborts.
-  `YTDLP_META_DIR=dir` reuses fresh (<24 h) `yt-dlp -J` files (`<id>.json`, `s_<id>.json` for Shorts).
-- Slugs: `data/slugs.json` (video id → short keyword slug) pins every URL forever; a new video gets an auto 3–4 keyword slug appended there by update.py. Edit it only before a page goes live.
-- Mood: FOCUS/RISE/SLEEP playlist first, then Deep Work Blocks → FOCUS, RELAX/First Light Sessions → RISE, anything else → SLEEP.
-- Store links: only kept when the store page names Morntide (Spotify checked via its embed page). Unverifiable links are dropped.
+## Build, check, preview
 
-## Build / check / deploy
-- `python3 tools/build.py` → `dist/`: home (+Latest releases), `/releases/`, `/releases/<slug>/`, `/focus/ /rise/ /sleep/`, `404.html`, `_redirects` (`/spa-bowls/` → Spa Room page), `sitemap.xml`. GA4 G-29XZ8MKWQS injected (`GA4_ID=` disables). JSON-LD: VideoObject (+Clip chapters), MusicRecording, BreadcrumbList, ItemList.
-- `tools/check_links.sh` — internal links resolve, external links 2xx/3xx.
-- Preview: `wrangler pages deploy dist --project-name morntidemusic-site --branch feature-releases`. Production deploys only from `main`.
+    python3 scripts/build.py     # -> dist/
+    python3 scripts/check.py     # legacy URLs, links, JSON-LD, sitemap, embargo, copy rules, sync filter
+    wrangler pages deploy dist --project-name morntidemusic-site --branch <preview-branch>
 
-## CI: `ci/auto-update.yml` (inactive; move to `.github/workflows/` to activate)
-Daily update → build → link check → deploy → commit data. Secrets: `CLOUDFLARE_API_TOKEN` (Pages:Edit, this account), `CLOUDFLARE_ACCOUNT_ID`.
-yt-dlp is often bot-blocked on GitHub runners; the run then fails closed and nothing deploys.
+Production deploys only from `main`. Python 3.11+, no dependencies.
+
+## Content
+- `data/catalog.json`: every session. `tier` is `core` (home, nav, player) or `archive` (kept live, with a banner).
+- `data/embargo.json`: scheduled sessions as `sha256(id) -> {vol, publishAt}`, so unpublished ids never sit in this public repo.
+- `scripts/pages.py` hub and Pomodoro copy, `scripts/notes.py` per-session notes, `src/` CSS and JS.
+
+## YouTube sync
+`.github/workflows/sync-youtube.yml` runs `scripts/sync_youtube.py` daily. With the `YOUTUBE_API_KEY` secret it uses the Data API;
+without it, RSS plus watch pages, which GitHub runners are often blocked from. It adds only public Music sessions of 45 minutes or more
+published since 2026-12-01, never Shorts or live replays. A new session gets template notes until someone adds them to `scripts/notes.py`.
+
+    python3 scripts/sync_youtube.py --dry-run
 
 See JARVIS_DNS.md for DNS.
