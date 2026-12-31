@@ -1,6 +1,374 @@
 {
  "sessions": [
   {
+   "id": "vCUAQ7DVXoQ",
+   "slug": "study-reading-quiet-fireplace-vol-14",
+   "vol": 14,
+   "title": "Study & Reading Music — 2 Hours Quiet Fireplace Library & Felt Piano (No Vocals)",
+   "publishedAt": "2026-12-31T14:30:02Z",
+   "duration": 7275,
+   "status": "public",
+   "useCases": [
+    "study",
+    "reading",
+    "cozy",
+    "deep-work"
+   ],
+   "description": "2 hours (2:01:15) of original cozy fireplace library deep work music for reading, writing, coding, and quiet evening concentration. No vocals. No drops.\n\nMUSIC TO WORK IN\nSettle into a rain-streaked wood-paneled library at dusk beneath an emerald banker's lamp. Soft felt piano, warm Rhodes chords, restrained muted guitar, and spacious analog warmth move at a steady 71 BPM pace—from Hearthside Pages through Quiet Hearth, Open Book II—layered over subtle crackling hearth firelight so your focus stays unbroken for two full hours.\n\nCONTINUE YOUR WORK SESSION\n• One Uninterrupted Work Hour (Electric Piano & Restrained Guitar): https://youtu.be/MPDy0P-CVc0\n• Morntide Sessions — 2 Hours of Deep Work Focus Music: https://youtu.be/L11Hc6Jc1SA\n• 1 Hour Coastal Morning Flow: https://youtu.be/Zite4mNEgIc\n• Full Uninterrupted Work Hours Playlist: https://www.youtube.com/playlist?list=PLW5TEEuOdNeY\n\nFree 50/10 Pomodoro Timer & Focus Sessions: https://morntidemusic.com/pomodoro/\n\nCHAPTERS\n00:00:00 Hearthside Pages\n00:03:31 Mahogany Shelf\n00:07:03 Amber Reading Lamp\n00:10:20 Velvet Armchair Dusk\n00:13:58 Quiet Study Ember\n00:17:30 Leather Bound Dusk\n00:21:16 Leather Bound Dusk II\n00:24:47 Brass Banker Lamp\n00:28:42 Quiet Folio\n00:32:17 Late Chapter Glow\n00:36:04 Late Chapter Glow II\n00:39:51 Oak Study Evening\n00:43:14 Oak Study Evening II\n00:46:49 Tea Steam and Ink\n00:50:09 Tea Steam and Ink II\n00:53:42 Old Atlas Desk\n00:57:14 Lantern Corner\n01:00:56 Lantern Corner II\n01:04:19 Quiet Alcove\n01:08:09 Quiet Alcove II\n01:11:42 Midnight Bookmark\n01:15:21 Cedar Shelf Dusk\n01:19:14 Cedar Shelf Dusk II\n01:23:07 Hearthside Margin Notes\n01:26:38 Velvet Armchair Quiet\n01:30:26 Velvet Armchair Quiet II\n01:34:20 Cozy Afternoon Flow\n01:38:15 Fireplace Library Dusk\n01:42:10 Fireplace Library Dusk II\n01:46:03 Felt Piano by the Fire\n01:49:57 Felt Piano by the Fire II\n01:53:49 Quiet Hearth, Open Book\n01:57:31 Quiet Hearth, Open Book II\n\nSubscribe to @morntidemusic for uninterrupted 1–2 hour deep work and cozy seasonal focus instrumentals every week.\n\n#DeepWork #FireplaceLibrary #FocusMusic #FeltPiano #MutedGuitar #Rhodes #FireplaceAmbience #StudyMusic #UninterruptedWork #Morntide",
+   "chapters": [
+    {
+     "t": 0,
+     "end": 211,
+     "title": "Hearthside Pages"
+    },
+    {
+     "t": 211,
+     "end": 423,
+     "title": "Mahogany Shelf"
+    },
+    {
+     "t": 423,
+     "end": 620,
+     "title": "Amber Reading Lamp"
+    },
+    {
+     "t": 620,
+     "end": 838,
+     "title": "Velvet Armchair Dusk"
+    },
+    {
+     "t": 838,
+     "end": 1050,
+     "title": "Quiet Study Ember"
+    },
+    {
+     "t": 1050,
+     "end": 1276,
+     "title": "Leather Bound Dusk"
+    },
+    {
+     "t": 1276,
+     "end": 1487,
+     "title": "Leather Bound Dusk II"
+    },
+    {
+     "t": 1487,
+     "end": 1722,
+     "title": "Brass Banker Lamp"
+    },
+    {
+     "t": 1722,
+     "end": 1937,
+     "title": "Quiet Folio"
+    },
+    {
+     "t": 1937,
+     "end": 2164,
+     "title": "Late Chapter Glow"
+    },
+    {
+     "t": 2164,
+     "end": 2391,
+     "title": "Late Chapter Glow II"
+    },
+    {
+     "t": 2391,
+     "end": 2594,
+     "title": "Oak Study Evening"
+    },
+    {
+     "t": 2594,
+     "end": 2809,
+     "title": "Oak Study Evening II"
+    },
+    {
+     "t": 2809,
+     "end": 3009,
+     "title": "Tea Steam and Ink"
+    },
+    {
+     "t": 3009,
+     "end": 3222,
+     "title": "Tea Steam and Ink II"
+    },
+    {
+     "t": 3222,
+     "end": 3434,
+     "title": "Old Atlas Desk"
+    },
+    {
+     "t": 3434,
+     "end": 3656,
+     "title": "Lantern Corner"
+    },
+    {
+     "t": 3656,
+     "end": 3859,
+     "title": "Lantern Corner II"
+    },
+    {
+     "t": 3859,
+     "end": 4089,
+     "title": "Quiet Alcove"
+    },
+    {
+     "t": 4089,
+     "end": 4302,
+     "title": "Quiet Alcove II"
+    },
+    {
+     "t": 4302,
+     "end": 4521,
+     "title": "Midnight Bookmark"
+    },
+    {
+     "t": 4521,
+     "end": 4754,
+     "title": "Cedar Shelf Dusk"
+    },
+    {
+     "t": 4754,
+     "end": 4987,
+     "title": "Cedar Shelf Dusk II"
+    },
+    {
+     "t": 4987,
+     "end": 5198,
+     "title": "Hearthside Margin Notes"
+    },
+    {
+     "t": 5198,
+     "end": 5426,
+     "title": "Velvet Armchair Quiet"
+    },
+    {
+     "t": 5426,
+     "end": 5660,
+     "title": "Velvet Armchair Quiet II"
+    },
+    {
+     "t": 5660,
+     "end": 5895,
+     "title": "Cozy Afternoon Flow"
+    },
+    {
+     "t": 5895,
+     "end": 6130,
+     "title": "Fireplace Library Dusk"
+    },
+    {
+     "t": 6130,
+     "end": 6363,
+     "title": "Fireplace Library Dusk II"
+    },
+    {
+     "t": 6363,
+     "end": 6597,
+     "title": "Felt Piano by the Fire"
+    },
+    {
+     "t": 6597,
+     "end": 6829,
+     "title": "Felt Piano by the Fire II"
+    },
+    {
+     "t": 6829,
+     "end": 7051,
+     "title": "Quiet Hearth, Open Book"
+    },
+    {
+     "t": 7051,
+     "end": 7275,
+     "title": "Quiet Hearth, Open Book II"
+    }
+   ],
+   "thumb": "https://i.ytimg.com/vi/vCUAQ7DVXoQ/maxresdefault.jpg",
+   "tier": "core",
+   "mood": "focus",
+   "stores": [],
+   "shorts": [
+    "gSItUJ7GVto"
+   ]
+  },
+  {
+   "id": "uEiqmb5fkKI",
+   "slug": "coding-deep-work-50-vol-13",
+   "vol": 13,
+   "title": "Coding & Deep Work Music — 50/10 Pomodoro Timer with Rain & Wurlitzer (2 Hours)",
+   "publishedAt": "2026-12-29T14:30:05Z",
+   "duration": 7132,
+   "status": "public",
+   "useCases": [
+    "pomodoro",
+    "coding",
+    "cozy",
+    "deep-work"
+   ],
+   "description": "2 hours (1:58:53) of original 50/10 Pomodoro deep work focus music for coding, writing, study, and uninterrupted late-night concentration. No vocals. No drops.\n\n50/10 POMODORO STRUCTURE\n• Block 1 Deep Focus: 00:00:00 – 00:50:00 (gentle chime at 00:50:00)\n• Short Break 1: 00:50:00 – 01:00:00 (resume chime at 01:00:00)\n• Block 2 Deep Focus: 01:00:00 – 01:50:00 (gentle chime at 01:50:00)\n• Short Break 2: 01:50:00 – 01:58:53 (calm rain-window wind-down)\n\nMUSIC TO WORK IN\nSettle in beside a rain-streaked Tokyo window after midnight. Warm Wurlitzer electric piano, restrained clean muted guitar, and subtle analog pads move at a steady 72 BPM pace—from Shibuya Rain Window through Dawn Light on the Terminal—paired with a clean on-screen 50/10 Pomodoro timer and soft harmonic transition chimes.\n\nCONTINUE YOUR WORK SESSION\n• One Uninterrupted Work Hour (Electric Piano & Restrained Guitar): https://youtu.be/MPDy0P-CVc0\n• Morntide Sessions — 2 Hours of Deep Work Focus Music: https://youtu.be/L11Hc6Jc1SA\n• 1 Hour Coastal Morning Flow: https://youtu.be/Zite4mNEgIc\n• Full Uninterrupted Work Hours Playlist: https://www.youtube.com/playlist?list=PLW5TEEuOdNeY\n\nFree 50/10 Pomodoro Timer & Focus Sessions: https://morntidemusic.com/pomodoro/\n\nCHAPTERS\n00:00:00 Shibuya Rain Window\n00:03:55 Warm Wurlitzer Terminal\n00:07:50 Muted Guitar at Midnight\n00:11:46 Neon on Wet Glass\n00:15:34 Quiet Keys, Slow Code\n00:19:28 Rain Lines Down the Pane\n00:23:20 Lantern Glow on the Desk\n00:27:15 Soft Chords Before the Chime\n00:31:01 Tokyo After the Last Train\n00:34:41 Cursor Blinking in the Rain\n00:38:37 Warm Keys by the Window\n00:42:18 Paper Notes and Rainfall\n00:46:00 Muted Strings, Steady Hands\n00:49:42 Streetlights Through the Storm\n00:53:22 Deep Work, Gentle Rain\n00:57:08 Wurlitzer in Low Light\n01:01:03 Umbrellas Below the Office\n01:04:59 Slow Groove of Raindrops\n01:08:49 Clean Lines of Code\n01:12:44 Midnight Tea, Warm Keys\n01:16:23 Guitar Under the Awning\n01:20:17 Focus Timer and Rain\n01:24:11 Soft Pads Over the City\n01:28:06 Quiet Station at Night\n01:32:03 Rain on the Rooftop Garden\n01:35:49 Steady Pulse of the Keys\n01:39:38 Window Seat, Warm Lamp\n01:43:31 Muted Guitar Reverie\n01:47:11 Long Night of Clear Thought\n01:51:05 Last Rain Before Morning\n01:54:56 Dawn Light on the Terminal\n\nSubscribe to @morntidemusic for uninterrupted 1–2 hour deep work and Pomodoro instrumentals every week.\n\n#DeepWork #PomodoroMusic #5010Pomodoro #FocusMusic #CodingMusic #Wurlitzer #TokyoRain #UninterruptedWork #Morntide",
+   "chapters": [
+    {
+     "t": 0,
+     "end": 235,
+     "title": "Shibuya Rain Window"
+    },
+    {
+     "t": 235,
+     "end": 470,
+     "title": "Warm Wurlitzer Terminal"
+    },
+    {
+     "t": 470,
+     "end": 706,
+     "title": "Muted Guitar at Midnight"
+    },
+    {
+     "t": 706,
+     "end": 934,
+     "title": "Neon on Wet Glass"
+    },
+    {
+     "t": 934,
+     "end": 1168,
+     "title": "Quiet Keys, Slow Code"
+    },
+    {
+     "t": 1168,
+     "end": 1400,
+     "title": "Rain Lines Down the Pane"
+    },
+    {
+     "t": 1400,
+     "end": 1635,
+     "title": "Lantern Glow on the Desk"
+    },
+    {
+     "t": 1635,
+     "end": 1861,
+     "title": "Soft Chords Before the Chime"
+    },
+    {
+     "t": 1861,
+     "end": 2081,
+     "title": "Tokyo After the Last Train"
+    },
+    {
+     "t": 2081,
+     "end": 2317,
+     "title": "Cursor Blinking in the Rain"
+    },
+    {
+     "t": 2317,
+     "end": 2538,
+     "title": "Warm Keys by the Window"
+    },
+    {
+     "t": 2538,
+     "end": 2760,
+     "title": "Paper Notes and Rainfall"
+    },
+    {
+     "t": 2760,
+     "end": 2982,
+     "title": "Muted Strings, Steady Hands"
+    },
+    {
+     "t": 2982,
+     "end": 3202,
+     "title": "Streetlights Through the Storm"
+    },
+    {
+     "t": 3202,
+     "end": 3428,
+     "title": "Deep Work, Gentle Rain"
+    },
+    {
+     "t": 3428,
+     "end": 3663,
+     "title": "Wurlitzer in Low Light"
+    },
+    {
+     "t": 3663,
+     "end": 3899,
+     "title": "Umbrellas Below the Office"
+    },
+    {
+     "t": 3899,
+     "end": 4129,
+     "title": "Slow Groove of Raindrops"
+    },
+    {
+     "t": 4129,
+     "end": 4364,
+     "title": "Clean Lines of Code"
+    },
+    {
+     "t": 4364,
+     "end": 4583,
+     "title": "Midnight Tea, Warm Keys"
+    },
+    {
+     "t": 4583,
+     "end": 4817,
+     "title": "Guitar Under the Awning"
+    },
+    {
+     "t": 4817,
+     "end": 5051,
+     "title": "Focus Timer and Rain"
+    },
+    {
+     "t": 5051,
+     "end": 5286,
+     "title": "Soft Pads Over the City"
+    },
+    {
+     "t": 5286,
+     "end": 5523,
+     "title": "Quiet Station at Night"
+    },
+    {
+     "t": 5523,
+     "end": 5749,
+     "title": "Rain on the Rooftop Garden"
+    },
+    {
+     "t": 5749,
+     "end": 5978,
+     "title": "Steady Pulse of the Keys"
+    },
+    {
+     "t": 5978,
+     "end": 6211,
+     "title": "Window Seat, Warm Lamp"
+    },
+    {
+     "t": 6211,
+     "end": 6431,
+     "title": "Muted Guitar Reverie"
+    },
+    {
+     "t": 6431,
+     "end": 6665,
+     "title": "Long Night of Clear Thought"
+    },
+    {
+     "t": 6665,
+     "end": 6896,
+     "title": "Last Rain Before Morning"
+    },
+    {
+     "t": 6896,
+     "end": 7132,
+     "title": "Dawn Light on the Terminal"
+    }
+   ],
+   "thumb": "https://i.ytimg.com/vi/uEiqmb5fkKI/maxresdefault.jpg",
+   "tier": "core",
+   "mood": "focus",
+   "stores": [],
+   "shorts": []
+  },
+  {
    "id": "jnpHZAaD9Kc",
    "slug": "adhd-deep-focus-quiet-vol-12",
    "vol": 12,
